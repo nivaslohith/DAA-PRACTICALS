@@ -65,3 +65,7 @@ Practical - 11
 Summary : This program implements the Floyd–Warshall Algorithm using Python to find the shortest distances between all pairs of vertices in a graph. It checks different paths and finds the shortest distance between vertices.
 
 Conclusion : Through this practical, I learned how the Floyd–Warshall Algorithm works and how to find the shortest distances between vertices in a graph. This practical helped me improve my understanding of graph algorithms and pathfinding.
+
+Practical - 12
+
+Summary : The Travelling Salesman Problem (TSP) is implemented in Python using the Brute Force approach. The program finds the shortest possible route that visits every city exactly once and returns to the starting city. It calculates the total cost of all possible routes and identifies the minimum-cost path.
